@@ -139,6 +139,13 @@
     footer { background: #14162b; color: #c9cbe0; padding: 40px 0; font-size: .92rem; }
     .footer-inner { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; }
     footer .logo { color: #fff; }
+    .footer-grid { display: grid; gap: 32px; grid-template-columns: 1fr 1fr 1.3fr; }
+    footer h4 { color: #fff; font-size: .95rem; margin-bottom: 10px; }
+    footer p { margin-bottom: 6px; }
+    footer a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+    .footer-text { margin-top: 12px; }
+    .footer-copy { border-top: 1px solid #2c2f4a; margin-top: 28px; padding-top: 20px; font-size: .85rem; }
+    @media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; gap: 24px; } }
 
     @media (max-width: 760px) {
       .nav-links { display: none; }
@@ -262,11 +269,27 @@
   </main>
 
   <footer>
-    <div class="container footer-inner">
-      <span class="logo"><span class="logo-mark">J</span> Juang Digital</span>
-      <span>WhatsApp: <a href="https://wa.me/5561936183622" target="_blank" rel="noopener">(61) 93618-3622</a></span>
-      <span>CNPJ: 70.231.445/0001-68</span>
-      <span>© <span id="ano">2026</span> Juang Digital. Todos os direitos reservados.</span>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="logo"><span class="logo-mark">J</span> Juang Digital</span>
+          <p class="footer-text">E-books e materiais em PDF.</p>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <p>WhatsApp: <a href="https://wa.me/5561936183622" target="_blank" rel="noopener">(61) 93618-3622</a></p>
+          <p>E-mail: <a href="mailto:juang.empresa@gmail.com">juang.empresa@gmail.com</a></p>
+          <p>Brasília/DF</p>
+        </div>
+        <div>
+          <h4>Dados da empresa</h4>
+          <p>Razão social: 70.231.445 ANGLEBY VAMBERG ALVES VIEIRA</p>
+          <p>CNPJ: 70.231.445/0001-68</p>
+          <p>Microempreendedor Individual (MEI)</p>
+          <p>Atividade: Edição de livros (CNAE 58.11-5-00)</p>
+        </div>
+      </div>
+      <p class="footer-copy">© <span id="ano">2026</span> Juang Digital. Todos os direitos reservados.</p>
     </div>
   </footer>
 
